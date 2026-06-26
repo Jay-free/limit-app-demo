@@ -3,23 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LIMIT 앱</title>
+  <title>LIMIT 앱 실행 중...</title>
+  <meta http-equiv="refresh" content="0; url=https://appetize.io/app/52pydf7l2twbiulcc5dioaroaa?device=pixel7&osVersion=13.0&autoplay=true">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { width: 100%; height: 100%; background: #111; }
-    iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-      display: block;
+    body {
+      background: #111;
+      color: white;
+      font-family: -apple-system, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      flex-direction: column;
+      gap: 16px;
     }
+    .spinner {
+      width: 40px; height: 40px;
+      border: 3px solid #333;
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    p { color: #888; font-size: 14px; }
+    a { color: #fff; }
   </style>
 </head>
 <body>
-  <iframe
-    src="https://appetize.io/embed/52pydf7l2twbiulcc5dioaroaa?device=pixel7&osVersion=13.0&autoplay=true&toolbar=false"
-    allow="autoplay"
-    allowfullscreen
-  ></iframe>
+  <div class="spinner"></div>
+  <p>앱을 불러오는 중... <a href="https://appetize.io/app/52pydf7l2twbiulcc5dioaroaa?device=pixel7&osVersion=13.0&autoplay=true">바로 이동</a></p>
+  <script>
+    window.location.replace("https://appetize.io/app/52pydf7l2twbiulcc5dioaroaa?device=pixel7&osVersion=13.0&autoplay=true");
+  </script>
 </body>
 </html>
